@@ -16,7 +16,9 @@ Bản dựng lại cơ chế cốt lõi của **Block Out! – Color Sort Puzzle
 ## Trả lời 4 câu hỏi đánh giá
 
 ### 1. Bạn chọn game nào, và vì sao?
-Tôi chọn **Block Out! – Color Sort Puzzle** vì hai lý do:
+Sau khi đã tải về và trải nghiệm hết 3 game mà nhà tuyển dụng giao thì **Block Out! – Color Sort Puzzle** là game em chơi cuốn nhất. Game được thiết kế rất đẹp, chỉn chu, cách chơi đơn giản dễ tiếp cận nhưng có chiều sâu và không gây nhàm chán.
+
+Bên cạnh cảm hứng trải nghiệm đó, em chọn dựng lại **Block Out!** vì hai lý do chính:
 - **Luật cốt lõi đơn giản nhưng giàu chiều sâu thiết kế màn**: Kéo khối màu theo ô lưới vào cổng cùng màu ở viền bảng giúp người chơi mới nắm luật trong vài giây đầu, nhưng khi xếp chồng thêm khối chữ `L`, tường cố định, khóa trục `↔`/`↕`, khối đóng băng `❄N` và khối 2 lớp màu, không gian giải đố mở rộng đủ sâu để tạo thử thách thật sự ở Màn 5.
 - **Bài toán kỹ thuật sát thực tế sản xuất game puzzle**: Điều khiển kéo thả mượt có bo góc (`corner-assist`), kiểm tra quét đường thoát cho khối lõm chữ `L`, tách dữ liệu JSON kèm Schema Validator và xây dựng **A\* Solver** tự kiểm màn đều là các hạng mục trọng tâm có thể làm tới nơi tới chốn trong 72 giờ.
 
@@ -39,7 +41,7 @@ Tôi chọn **Block Out! – Color Sort Puzzle** vì hai lý do:
 - Chưa playtest rộng trên nhiều thiết bị di động thật (iOS Safari / Android Chrome) để tinh chỉnh độ nhạy chạm ngón tay và cân chỉnh `timeLimit` theo dữ liệu thực tế.
 
 ### 3. Màn 5 khó hơn màn 1 ở chỗ nào? Bạn tăng độ khó bằng cách nào?
-Tôi áp dụng nguyên tắc **mỗi màn giới thiệu thêm đúng 1 cơ chế mới**, được kiểm chứng liên tục bằng A\* Solver để đảm bảo độ khó tăng đều và công bằng:
+Em áp dụng nguyên tắc **mỗi màn giới thiệu thêm đúng 1 cơ chế mới**, được kiểm chứng liên tục bằng A\* Solver để đảm bảo độ khó tăng đều và công bằng:
 
 | Màn | Tên màn | Lưới | Điều mới duy nhất được học | Số bước tối ưu (A\*) | Thời gian |
 |---|---|---:|---|---:|---:|
