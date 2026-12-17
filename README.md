@@ -11,6 +11,12 @@
 
 Bản dựng lại cơ chế cốt lõi của **Block Out! – Color Sort Puzzle** (Grand Games), gồm **5 màn chơi có độ khó tăng dần tách hoàn toàn ra file JSON**, công cụ **A\* Solver** tự kiểm chứng tính giải được & số bước tối thiểu, cùng **Studio tạo Màn 6 trực quan** ngay trong game.
 
+### Hình ảnh thực tế
+
+| Màn hình Menu · Chủ đề Sân khấu Disco 3D | Giao diện trong màn chơi · Khối vát kim cương 4 mặt |
+| :---: | :---: |
+| ![Màn hình Menu Block Out!](./docs/screenshots/menu-disco.jpg) | ![Màn chơi Block Out!](./docs/screenshots/gameplay-disco.jpg) |
+
 ---
 
 ## Trả lời 4 câu hỏi đánh giá
