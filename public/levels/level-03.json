@@ -1,0 +1,90 @@
+{
+  "id": "level-03",
+  "name": "Đường ray",
+  "lesson": "Mới: Khối khóa trục (↔ chỉ trượt ngang, ↕ chỉ trượt dọc) — tháo nút đường ray theo đúng thứ tự!",
+  "cols": 5,
+  "rows": 5,
+  "timeLimit": 75,
+  "walls": [[2, 4]],
+  "gates": [
+    { "edge": "top", "start": 2, "length": 1, "color": "blue" },
+    { "edge": "top", "start": 4, "length": 1, "color": "cyan" },
+    { "edge": "right", "start": 0, "length": 1, "color": "red" },
+    { "edge": "right", "start": 3, "length": 1, "color": "orange" },
+    { "edge": "left", "start": 2, "length": 1, "color": "yellow" },
+    { "edge": "bottom", "start": 0, "length": 2, "color": "green" },
+    { "edge": "bottom", "start": 3, "length": 1, "color": "purple" }
+  ],
+  "blocks": [
+    {
+      "id": "G1",
+      "color": "green",
+      "x": 0,
+      "y": 0,
+      "cells": [[0, 0], [0, 1], [1, 1]],
+      "axis": "any",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "R1",
+      "color": "red",
+      "x": 1,
+      "y": 0,
+      "cells": [[0, 0], [1, 0]],
+      "axis": "horizontal",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "P1",
+      "color": "purple",
+      "x": 3,
+      "y": 0,
+      "cells": [[0, 0], [0, 1]],
+      "axis": "vertical",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "B1",
+      "color": "blue",
+      "x": 2,
+      "y": 1,
+      "cells": [[0, 0], [0, 1]],
+      "axis": "vertical",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "Y1",
+      "color": "yellow",
+      "x": 3,
+      "y": 2,
+      "cells": [[0, 0], [1, 0]],
+      "axis": "horizontal",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "O1",
+      "color": "orange",
+      "x": 1,
+      "y": 3,
+      "cells": [[0, 0], [1, 0]],
+      "axis": "horizontal",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "C1",
+      "color": "cyan",
+      "x": 4,
+      "y": 3,
+      "cells": [[0, 0], [0, 1]],
+      "axis": "any",
+      "ice": 0,
+      "innerColor": null
+    }
+  ]
+}

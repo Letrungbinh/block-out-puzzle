@@ -1,0 +1,45 @@
+{
+  "id": "level-01",
+  "name": "Khởi động",
+  "lesson": "Kéo từng khối màu ra đúng cổng cùng màu — giải phóng khối chắn đường trước!",
+  "cols": 4,
+  "rows": 4,
+  "timeLimit": 45,
+  "walls": [],
+  "gates": [
+    { "edge": "top", "start": 0, "length": 2, "color": "green" },
+    { "edge": "right", "start": 1, "length": 1, "color": "red" },
+    { "edge": "right", "start": 3, "length": 1, "color": "yellow" },
+    { "edge": "bottom", "start": 2, "length": 2, "color": "blue" }
+  ],
+  "blocks": [
+    {
+      "id": "Y1",
+      "color": "yellow",
+      "x": 1,
+      "y": 3,
+      "cells": [[0, 0], [1, 0]]
+    },
+    {
+      "id": "B1",
+      "color": "blue",
+      "x": 2,
+      "y": 1,
+      "cells": [[0, 0], [0, 1]]
+    },
+    {
+      "id": "R1",
+      "color": "red",
+      "x": 0,
+      "y": 1,
+      "cells": [[0, 0], [1, 0]]
+    },
+    {
+      "id": "G1",
+      "color": "green",
+      "x": 0,
+      "y": 2,
+      "cells": [[0, 0], [0, 1]]
+    }
+  ]
+}

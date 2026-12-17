@@ -1,0 +1,53 @@
+{
+  "id": "level-02",
+  "name": "Góc khuất",
+  "lesson": "Mới: Khối chữ L, ô tường cố định & độ rộng cổng — đỗ tạm khối để luồn qua hành lang hẹp!",
+  "cols": 5,
+  "rows": 5,
+  "timeLimit": 65,
+  "walls": [[2, 0], [2, 2]],
+  "gates": [
+    { "edge": "left", "start": 0, "length": 1, "color": "orange" },
+    { "edge": "top", "start": 0, "length": 2, "color": "red" },
+    { "edge": "top", "start": 3, "length": 2, "color": "blue" },
+    { "edge": "right", "start": 1, "length": 2, "color": "green" },
+    { "edge": "right", "start": 3, "length": 2, "color": "yellow" }
+  ],
+  "blocks": [
+    {
+      "id": "O1",
+      "color": "orange",
+      "x": 3,
+      "y": 0,
+      "cells": [[0, 0], [1, 0]]
+    },
+    {
+      "id": "G1",
+      "color": "green",
+      "x": 0,
+      "y": 1,
+      "cells": [[0, 0], [1, 0], [0, 1]]
+    },
+    {
+      "id": "B1",
+      "color": "blue",
+      "x": 3,
+      "y": 1,
+      "cells": [[0, 0], [0, 1], [1, 1]]
+    },
+    {
+      "id": "R1",
+      "color": "red",
+      "x": 1,
+      "y": 3,
+      "cells": [[0, 0], [1, 0]]
+    },
+    {
+      "id": "Y1",
+      "color": "yellow",
+      "x": 3,
+      "y": 3,
+      "cells": [[0, 0], [0, 1]]
+    }
+  ]
+}

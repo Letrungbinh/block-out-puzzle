@@ -1,0 +1,102 @@
+{
+  "id": "level-05",
+  "name": "Tổng lực",
+  "lesson": "Mới: Khối 2 lớp màu — thoát lớp vỏ ngoài trước để lộ lõi bên trong, rồi đưa lõi ra đúng cổng!",
+  "cols": 6,
+  "rows": 6,
+  "timeLimit": 120,
+  "walls": [[2, 0], [3, 3]],
+  "gates": [
+    { "edge": "top", "start": 0, "length": 1, "color": "cyan" },
+    { "edge": "top", "start": 3, "length": 2, "color": "purple" },
+    { "edge": "right", "start": 0, "length": 1, "color": "red" },
+    { "edge": "right", "start": 1, "length": 2, "color": "green" },
+    { "edge": "right", "start": 3, "length": 1, "color": "orange" },
+    { "edge": "left", "start": 2, "length": 1, "color": "yellow" },
+    { "edge": "left", "start": 4, "length": 2, "color": "blue" },
+    { "edge": "bottom", "start": 4, "length": 1, "color": "orange" },
+    { "edge": "bottom", "start": 5, "length": 1, "color": "cyan" }
+  ],
+  "blocks": [
+    {
+      "id": "D1",
+      "color": "red",
+      "innerColor": "blue",
+      "x": 0,
+      "y": 0,
+      "cells": [[0, 0], [1, 0]],
+      "axis": "any",
+      "ice": 0
+    },
+    {
+      "id": "C1",
+      "color": "cyan",
+      "x": 0,
+      "y": 1,
+      "cells": [[0, 0], [0, 1]],
+      "axis": "vertical",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "V1",
+      "color": "orange",
+      "x": 4,
+      "y": 0,
+      "cells": [[0, 0], [0, 1]],
+      "axis": "vertical",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "D2",
+      "color": "purple",
+      "innerColor": "orange",
+      "x": 1,
+      "y": 2,
+      "cells": [[0, 0], [1, 0]],
+      "axis": "any",
+      "ice": 2
+    },
+    {
+      "id": "H1",
+      "color": "yellow",
+      "x": 3,
+      "y": 2,
+      "cells": [[0, 0], [1, 0]],
+      "axis": "horizontal",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "G1",
+      "color": "green",
+      "x": 0,
+      "y": 3,
+      "cells": [[0, 0], [1, 0], [0, 1]],
+      "axis": "any",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "Y1",
+      "color": "cyan",
+      "x": 4,
+      "y": 3,
+      "cells": [[0, 0], [0, 1]],
+      "axis": "any",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "B2",
+      "color": "blue",
+      "x": 2,
+      "y": 4,
+      "cells": [[0, 0], [0, 1], [1, 1]],
+      "axis": "any",
+      "ice": 4,
+      "innerColor": null
+    }
+  ]
+}

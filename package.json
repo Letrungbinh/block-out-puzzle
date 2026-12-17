@@ -1,0 +1,21 @@
+{
+  "name": "block-out-puzzle",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Block Out! - Color Sort Puzzle prototype with 5 progressive levels, JSON data-driven levels, and A* Solvability & Optimal Moves Solver",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "verify-levels": "tsx scripts/verify-levels.ts",
+    "test": "vitest run --exclude _backup/**"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "level-04",
+  "name": "Phá băng",
+  "lesson": "Mới: Khối băng (❄N) không thể kéo cho đến khi bạn giải thoát đủ N khối khác!",
+  "cols": 5,
+  "rows": 6,
+  "timeLimit": 90,
+  "walls": [[4, 2]],
+  "gates": [
+    { "edge": "top", "start": 0, "length": 1, "color": "cyan" },
+    { "edge": "top", "start": 3, "length": 2, "color": "purple" },
+    { "edge": "right", "start": 0, "length": 1, "color": "red" },
+    { "edge": "left", "start": 2, "length": 1, "color": "blue" },
+    { "edge": "left", "start": 3, "length": 1, "color": "yellow" },
+    { "edge": "right", "start": 3, "length": 2, "color": "green" },
+    { "edge": "bottom", "start": 3, "length": 1, "color": "orange" }
+  ],
+  "blocks": [
+    {
+      "id": "R1",
+      "color": "red",
+      "x": 0,
+      "y": 0,
+      "cells": [[0, 0], [1, 0]],
+      "axis": "any",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "C1",
+      "color": "cyan",
+      "x": 0,
+      "y": 1,
+      "cells": [[0, 0], [0, 1]],
+      "axis": "vertical",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "O1",
+      "color": "orange",
+      "x": 3,
+      "y": 0,
+      "cells": [[0, 0], [0, 1]],
+      "axis": "vertical",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "B1",
+      "color": "blue",
+      "x": 1,
+      "y": 2,
+      "cells": [[0, 0], [1, 0], [2, 0]],
+      "axis": "horizontal",
+      "ice": 2,
+      "innerColor": null
+    },
+    {
+      "id": "G1",
+      "color": "green",
+      "x": 0,
+      "y": 3,
+      "cells": [[0, 0], [1, 0], [0, 1]],
+      "axis": "any",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "Y1",
+      "color": "yellow",
+      "x": 2,
+      "y": 3,
+      "cells": [[0, 0], [1, 0]],
+      "axis": "horizontal",
+      "ice": 0,
+      "innerColor": null
+    },
+    {
+      "id": "P1",
+      "color": "purple",
+      "x": 3,
+      "y": 4,
+      "cells": [[0, 0], [0, 1], [1, 1]],
+      "axis": "any",
+      "ice": 3,
+      "innerColor": null
+    }
+  ]
+}
