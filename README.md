@@ -61,6 +61,14 @@ Em áp dụng nguyên tắc **mỗi màn giới thiệu thêm đúng 1 cơ chế
 
 ---
 
+## Điểm nhấn Thiết kế (UI/UX & Game Feel)
+Bên cạnh phần lập trình cốt lõi, em trực tiếp định hướng và tinh chỉnh toàn bộ trải nghiệm thị giác – tương tác cho game thay vì giữ giao diện mặc định:
+- **Nhận diện thị giác thống nhất (Sân khấu Disco 3D & Gạch vát kim cương)**: Tự chọn chủ đề **Disco Lăng kính** xuyên suốt từ Splash, Menu, Chọn màn đến Bảng tổng kết Thắng/Thua; khi vào màn chơi, nền sân khấu tự động hạ dịu sang tông tím sâu kết hợp lòng bàn cờ tối để 7 màu khối gạch vát 4 mặt luôn đạt độ tương phản cao nhất, không gây rối mắt khi giải đố.
+- **Tín hiệu trực quan dễ hiểu không cần đọc nhiều chữ (Visual Feedback)**: Bỏ toàn bộ nhãn ID kỹ thuật trên khối; thay bằng luồng sáng hút khi kéo khối tới sát cổng, mũi tên khóa trục 3D có hiệu ứng nhịp thở & cảnh báo vàng khi kéo sai hướng, biểu tượng bông tuyết vector sắc nét và âm thanh phản hồi từng thao tác (Web Audio API 124 BPM).
+- **Bố cục & luồng người dùng gọn gàng**: Tối giản màn hình Splash (chỉ giữ Logo lắp ghép + tên `BLOCK OUT!`), tách rõ luồng Menu (`Chơi ngay` → ô chọn màn đa sắc, `Âm thanh`, `Hướng dẫn`, `Thành tích`), căn giữa cụm HUD trực diện phía trên bàn cờ, mặc định ẩn bảng Solver khi mới vào màn và phân màu 3D rõ ràng cho từng nút điều khiển.
+
+---
+
 ## Kiến trúc mã nguồn & hướng dẫn kiểm tra
 
 ```text
