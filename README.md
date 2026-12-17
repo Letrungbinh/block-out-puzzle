@@ -1,5 +1,9 @@
 # Block Out! — Color Sort Puzzle (Bài về nhà · Builder)
 
+- **Chơi trực tiếp trên web**: https://letrungbinh.github.io/block-out-puzzle/
+- **Mã nguồn (GitHub)**: https://github.com/Letrungbinh/block-out-puzzle
+- **Nhật ký dùng AI**: [AI_LOG.md](./AI_LOG.md)
+
 Bản dựng lại cơ chế chính của **Block Out! – Color Sort Puzzle** (Grand Games) trên nền web (**HTML5 Canvas 2D + TypeScript + Vite**), tách rời hoàn toàn dữ liệu 5 màn chơi sang JSON và tích hợp công cụ **A\* Solver + Studio tạo màn JSON trực quan**.
 
 - **Âm thanh & Đồ họa**: 100% tự vẽ thủ công bằng Canvas 2D & CSS (chủ đề **Sân khấu Disco Lăng kính 3D**, gạch vát cạnh kim cương 4 mặt, khung bàn cờ tím ánh kim, hiệu ứng phát sáng cổng, mũi tên khóa trục 3D động) và tổng hợp âm thanh trực tiếp bằng **Web Audio API** (nhạc nền sôi động 124 BPM + hiệu ứng Splash, bấm nút, kéo/thoát khối, tách lớp, vỡ băng, thắng/thua) — **không sao chép code hay tài nguyên từ game gốc**.
